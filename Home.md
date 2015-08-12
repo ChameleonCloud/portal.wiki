@@ -1,4 +1,4 @@
-# Chameleon Wiki
+Welcome to the Chameleon Wiki!
 
 ## Miscellaneous
 
