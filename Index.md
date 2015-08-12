@@ -2,4 +2,4 @@
 
 ## Miscellaneous
 
-* [[Dumping MySQL to SQLite|dumping-mysql-sqlite]]
+* [[Dumping MySQL to SQLite|Dumping-MySQL-to-SQLite]]
