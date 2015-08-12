@@ -1,4 +1,4 @@
-Welcome to the Chameleon Wiki!
+Welcome to the ChameleonCloud/portal Wiki!
 
 ## Miscellaneous
 
