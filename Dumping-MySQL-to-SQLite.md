@@ -13,7 +13,7 @@ Here are the steps:
    python manage.py migrate
    ```
 
-2. Dump the database _data only_
+2. Dump the database _data only_!
 
    ```
    mysqldump --no-create-info --skip-create-options --compatible=ansi \
@@ -21,9 +21,7 @@ Here are the steps:
        -h $DB_HOST -u $DB_USER -p $DB_NAME > database.mysqldump
    ```
 
-2. Substitute unsupported SQL in the data dump
-
-   Make a copy first.
+2. Substitute unsupported SQL in the data dump. Make a copy first.
 
    ```
    cp database.mysqldump database.mysqldump.1
