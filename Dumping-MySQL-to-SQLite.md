@@ -1,3 +1,5 @@
+**DEPRECATED! Use [this method](Migrating-data-between-instances) instead.**
+
 Inspired by [this comment](http://stackoverflow.com/a/25083031), we can migrate the MySQL database from production MySQL to local development SQLite. Because of various incompatibilities between MySQL and SQLite, I've modified the process described in that comment to be more consistently useful.
 
 Here are the steps:
