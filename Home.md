@@ -2,4 +2,4 @@ Welcome to the ChameleonCloud/portal Wiki!
 
 ## Miscellaneous
 
-* [[Dumping MySQL to SQLite|Dumping-MySQL-to-SQLite]]
+* [[Migrating data between instances|Migrating-data-between-instances]]
