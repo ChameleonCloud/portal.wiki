@@ -5,7 +5,8 @@ To move data between instances use the Django [dumpdata][1] command.
 Run an instance of the `portal` container with a production environment config. Map in a local volume to export data to:
 
 ```
-user@localhost   $ docker run -it --rm -v /path/to/datadump:/datadump --env-file chameleon.env portal_portal bash
+user@localhost   $ docker run -it --rm -v /path/to/datadump:/datadump \
+        --env-file chameleon.env portal_portal bash
 root@<container> # ./manage.py dumpdata --natural -e contenttypes \
         -e admin -e auth.Permission -e reversion > /datadump/datadump.json
 root@<container> # exit
