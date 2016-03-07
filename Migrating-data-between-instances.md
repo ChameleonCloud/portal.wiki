@@ -6,7 +6,8 @@ Run an instance of the `portal` container with a production environment config. 
 
 ```
 user@localhost   $ docker run -it --rm -v /path/to/datadump:/datadump --env-file chameleon.env portal_portal bash
-root@<container> # ./manage.py dumpdata > /datadump/datadump.json
+root@<container> # ./manage.py dumpdata --natural -e contenttypes \
+        -e admin -e auth.Permission -e reversion > /datadump/datadump.json
 root@<container> # exit
 ```
 
